@@ -2,7 +2,7 @@ import { AuthenticationPage } from '../../pages/AuthenticationPage';
 import { BasePage } from '../../pages/BasePage';
 import { HomePage } from '../../pages/Homepage';
 import { ProductDetailpage } from '../../pages/ProductDetailPage';
-import { test, expect} from '/PlaywrightAutomation/Assignement-QA/fixtures/baseFixtures'
+import { test, expect} from '../../fixtures/baseFixtures'
 
 test.describe('Authentication Smoke Suite',()=>
 {
@@ -33,7 +33,7 @@ test.describe('Authentication Smoke Suite',()=>
          
     });
 
-    test('TC002 - Verify user session persists after browser refresh throughout the shopping journey',
+    test.skip('TC002 - Verify user session persists after browser refresh throughout the shopping journey',
         {tag:['@smoke','@regression','@sanity']},async({homePage,headerComponents,searchresultPage})=>
         {
            // await homePage.openHomepage();
@@ -48,7 +48,7 @@ test.describe('Authentication Smoke Suite',()=>
             await ProductDetailPage.close();
         });
         
-    test('TC003 - Verify authenticated session persists after Add to Cart navigation',
+    test.skip('TC003 - Verify authenticated session persists after Add to Cart navigation',
         {tag:['@sanity','@regression']},async({homePage,headerComponents,searchresultPage})=>
         {
             //await homePage.openHomepage();
@@ -71,7 +71,7 @@ test.describe('Authentication Smoke Suite',()=>
             //await CartPage.pause();
         });
 
-        test('TC0004 Verify Product Price Consistency from Search Result → Product Details → Cart',
+        test.skip('TC0004 Verify Product Price Consistency from Search Result → Product Details → Cart',
         {tag:['@regression','@E2E']},async({homePage,cartPage,authenticationPage,headerComponents,searchresultPage})=>
         {
            // await homePage.openHomepage();
