@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Playwright
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+playwright/.auth/
+
+# Authentication / Storage State
+storageState/
+
+# Allure Reports
+allure-report/
+allure-results/
+
+# Environment Variables
+.env
+
+# OS / IDE
+.DS_Store
+.vscode/

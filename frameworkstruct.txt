@@ -1,0 +1,146 @@
+Amazon-Playwright-Framework/
+│
+├── .github/
+│   └── workflows/
+│       └── playwright.yml                 # GitHub Actions CI
+│
+├── config/
+│   ├── env.ts                             # Environment variables
+│   ├── routes.ts                          # Application routes
+│   ├── constants.ts                       # Common constants
+│   ├── globalSetup.ts                     # Login & storageState creation
+│   ├── globalTeardown.ts
+│   └── tags.ts                            # Tag constants (optional)
+│
+├── data/
+│   ├── users.json
+│   ├── products.json
+│   ├── searchKeywords.json
+│   ├── addresses.json
+│   ├── payment.json
+│   └── expectedResults.json
+│
+├── fixtures/
+│   ├── baseFixture.ts
+│   ├── authenticatedFixture.ts
+│   ├── apiFixture.ts
+│   └── testDataFixture.ts
+│
+├── pages/
+│   ├── BasePage.ts
+│   │
+│   ├── LoginPage.ts
+│   ├── HomePage.ts
+│   ├── SearchResultsPage.ts
+│   ├── ProductDetailsPage.ts
+│   ├── CartPage.ts
+│   ├── CheckoutPage.ts
+│   ├── PaymentPage.ts
+│   ├── OrdersPage.ts
+│   ├── ProfilePage.ts
+│   │
+│   ├── HeaderComponent.ts
+│   ├── FooterComponent.ts
+│   └── CommonComponent.ts
+│
+├── helpers/
+│   ├── PriceParser.ts
+│   ├── PriceComparator.ts
+│   ├── ProductSelector.ts
+│   ├── CartCalculator.ts
+│   ├── FilterValidator.ts
+│   ├── SortValidator.ts
+│   ├── TextValidator.ts
+│   ├── DeliveryValidator.ts
+│   ├── CheckoutValidator.ts
+│   ├── NetworkValidator.ts
+│   ├── ProductValidator.ts
+│   ├── JsonComparator.ts
+│   ├── DateValidator.ts
+│   ├── PerformanceValidator.ts
+│   └── BrowserValidator.ts
+│
+├── utils/
+│   ├── WaitUtil.ts
+│   ├── Logger.ts
+│   ├── ScreenshotUtil.ts
+│   ├── TraceUtil.ts
+│   ├── RetryUtil.ts
+│   ├── RandomDataUtil.ts
+│   ├── JsonReader.ts
+│   ├── ExcelReader.ts
+│   ├── DateUtil.ts
+│   ├── BrowserUtil.ts
+│   ├── ApiUtil.ts
+│   ├── NetworkUtil.ts
+│   ├── FileUtil.ts
+│   └── ReportUtil.ts
+│
+├── api/
+│   ├── AuthApi.ts
+│   ├── SearchApi.ts
+│   ├── CartApi.ts
+│   ├── CheckoutApi.ts
+│   └── OrdersApi.ts
+│
+├── tests/
+│   │
+│   ├── smoke/
+│   │   ├── authentication.smoke.spec.ts
+│   │   ├── homepage.smoke.spec.ts
+│   │   ├── search.smoke.spec.ts
+│   │   ├── cart.smoke.spec.ts
+│   │   └── checkout.smoke.spec.ts
+│   │
+│   ├── sanity/
+│   │   ├── search.sanity.spec.ts
+│   │   ├── filters.sanity.spec.ts
+│   │   ├── product.sanity.spec.ts
+│   │   ├── cart.sanity.spec.ts
+│   │   └── checkout.sanity.spec.ts
+│   │
+│   ├── regression/
+│   │   ├── authentication.regression.spec.ts
+│   │   ├── homepage.regression.spec.ts
+│   │   ├── search.regression.spec.ts
+│   │   ├── filters.regression.spec.ts
+│   │   ├── sorting.regression.spec.ts
+│   │   ├── product.regression.spec.ts
+│   │   ├── cart.regression.spec.ts
+│   │   ├── checkout.regression.spec.ts
+│   │   ├── payment.regression.spec.ts
+│   │   └── orders.regression.spec.ts
+│   │
+│   ├── e2e/
+│   │   ├── guestCheckout.e2e.spec.ts
+│   │   ├── loggedInShopping.e2e.spec.ts
+│   │   └── paymentJourney.e2e.spec.ts
+│   │
+│   ├── api/
+│   │   ├── search.api.spec.ts
+│   │   ├── cart.api.spec.ts
+│   │   └── checkout.api.spec.ts
+│   │
+│   ├── negative/
+│   │
+│   ├── edge/
+│   │
+│   └── performance/
+│
+├── storageState/
+│   └── auth.json
+│
+├── reports/
+│
+├── screenshots/
+│
+├── traces/
+│
+├── videos/
+│
+├── playwright.config.ts
+├── package.json
+├── tsconfig.json
+├── .env
+├── .gitignore
+└── README.md
